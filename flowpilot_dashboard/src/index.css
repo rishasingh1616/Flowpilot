@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: Inter, sans-serif;
+  transition: all 0.3s ease;
+}
+
+.dark body {
+  background: #020617;
+  color: white;
+}
+
+body:not(.dark) {
+  background: #f8fafc;
+  color: #0f172a;
+}
